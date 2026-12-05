@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f58bb8" />
+    <meta
+      name="description"
+      content="Entenda os fluxos de cadastro, login, consulta e transferência interna do Oink Bank."
+    />
+    <title>Oink Bank — Como funciona</title>
+    <link rel="icon" href="IMG/porquinho-icone.webp" type="image/webp" />
+    <link rel="stylesheet" href="CSS/style.css" />
+    <script src="JavaScript/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a
+          class="brand"
+          href="index.html"
+          aria-label="Oink Bank — página inicial"
+        >
+          <img
+            class="brand-image"
+            src="IMG/porquinho-icone.webp"
+            width="251"
+            height="161"
+            alt=""
+          />
+          <span class="brand-wordmark"
+            ><strong>oink bank</strong><small>Sistema bancário web</small></span
+          >
+        </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-controls="navegacao-principal"
+          aria-expanded="false"
+          aria-label="Abrir menu de navegação"
+        >
+          <span>Menu</span
+          ><span class="menu-lines" aria-hidden="true"
+            ><span></span><span></span><span></span
+          ></span>
+        </button>
+        <nav
+          class="main-nav"
+          id="navegacao-principal"
+          aria-label="Navegação principal"
+        >
+          <a href="index.html">Início</a
+          ><a href="funcionalidades.html">Funcionalidades</a
+          ><a href="demonstracao.html">Demonstração</a
+          ><a href="como-funciona.html" aria-current="page">Como funciona</a
+          ><a href="tecnologia.html">Tecnologias</a
+          ><a href="sobre.html">Sobre</a
+          ><a
+            class="nav-external"
+            href="https://oiink.netlify.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Acessar sistema <span aria-hidden="true">↗</span></a
+          ><a
+            class="nav-github"
+            href="https://github.com/Esley-Bertoldo/oink-bank"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub <span aria-hidden="true">↗</span></a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section class="page-hero">
+        <div class="container page-hero-grid">
+          <div>
+            <p class="eyebrow">Fluxo de utilização</p>
+            <h1>Como o sistema <span>funciona.</span></h1>
+            <p class="hero-lead">
+              O Oink Bank organiza as ações principais em etapas: cadastro,
+              acesso, consulta da conta e realização de operações internas.
+            </p>
+          </div>
+          <div class="hero-art">
+            <img
+              class="hero-mascot"
+              src="IMG/porquinho.webp"
+              width="251"
+              height="161"
+              alt="Mascote de porquinho do Oink Bank sobre fundo rosa"
+            /><span class="hero-art-label"
+              >Etapas da experiência principal</span
+            >
+          </div>
+        </div>
+      </section>
+      <section class="content-section white">
+        <div class="container">
+          <div class="section-heading center">
+            <p class="eyebrow">Caminho principal</p>
+            <h2>
+              Quatro etapas para explorar o
+              <span class="heading-accent">sistema.</span>
+            </h2>
+          </div>
+          <ol class="steps-list">
+            <li class="step-item">
+              <span class="step-count" aria-hidden="true">01</span>
+              <div>
+                <h3>Cadastro</h3>
+                <p>
+                  O usuário preenche os dados solicitados. O backend registra o
+                  cliente e cria automaticamente o usuário de acesso e a conta
+                  vinculada.
+                </p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-count" aria-hidden="true">02</span>
+              <div>
+                <h3>Login</h3>
+                <p>
+                  O usuário acessa o sistema informando CPF e senha. Com
+                  credenciais válidas, o aplicativo abre a área inicial e
+                  consulta as informações da conta.
+                </p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-count" aria-hidden="true">03</span>
+              <div>
+                <h3>Painel da conta</h3>
+                <p>
+                  O painel apresenta saldo, agência, número da conta, atalhos e
+                  um resumo das movimentações recentes.
+                </p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-count" aria-hidden="true">04</span>
+              <div>
+                <h3>Consulta ou transferência</h3>
+                <p>
+                  O usuário consulta o extrato e o histórico ou inicia uma
+                  transferência interna informando CPF do destinatário e valor,
+                  com confirmação por PIN.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+      <section class="content-section pink-tint">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Regras das operações</p>
+            <h2>
+              Condições aplicadas às
+              <span class="heading-accent">transferências.</span>
+            </h2>
+            <p>
+              O backend verifica as condições antes de registrar a movimentação.
+            </p>
+          </div>
+          <div class="rule-grid">
+            <article class="rule-card">
+              <strong>R$ 0,01 a R$ 250 mil</strong>
+              <p>
+                Limite mínimo e máximo por transferência, com até duas casas
+                decimais.
+              </p>
+            </article>
+            <article class="rule-card">
+              <strong>Contas diferentes e ativas</strong>
+              <p>
+                As contas de origem e destino precisam existir, ser diferentes e
+                estar aptas à operação.
+              </p>
+            </article>
+            <article class="rule-card">
+              <strong>Saldo suficiente</strong>
+              <p>
+                A conta de origem precisa ter saldo para cobrir o valor
+                transferido.
+              </p>
+            </article>
+            <article class="rule-card">
+              <strong>PIN de 4 dígitos</strong>
+              <p>
+                As transferências são confirmadas por PIN numérico. Na primeira
+                operação, o usuário pode cadastrar esse PIN.
+              </p>
+            </article>
+            <article class="rule-card">
+              <strong>Regra antirrepetição</strong>
+              <p>
+                São permitidas até duas transferências do mesmo valor pela mesma
+                conta em uma janela de dois minutos.
+              </p>
+            </article>
+            <article class="rule-card">
+              <strong>Estado da conta</strong>
+              <p>
+                A desativação exige saldo zerado. A reativação pode ser
+                solicitada em até sete dias.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <a
+          class="footer-brand"
+          href="index.html"
+          aria-label="Oink Bank — voltar à página inicial"
+          ><img src="IMG/porquinho.webp" width="251" height="161" alt="" /><span
+            ><strong>Oink Bank</strong
+            ><small>Projeto acadêmico · UNINASSAU</small></span
+          ></a
+        >
+        <nav class="footer-links" aria-label="Links do rodapé">
+          <a href="funcionalidades.html">Funcionalidades</a
+          ><a href="demonstracao.html">Demonstração</a
+          ><a href="tecnologia.html">Tecnologias</a
+          ><a href="sobre.html">Sobre</a
+          ><a
+            href="https://github.com/Esley-Bertoldo/oink-bank"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub ↗</a
+          >
+        </nav>
+      </div>
+      <div class="container footer-bottom">
+        <p>
+          © <span data-current-year>2026</span> Oink Bank · Projeto acadêmico de
+          Ciência da Computação.
+        </p>
+        <p>Ambiente demonstrativo. Não realiza operações financeiras reais.</p>
+      </div>
+    </footer>
+  </body>
+</html>
